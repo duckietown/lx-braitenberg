@@ -48,8 +48,8 @@ The most up-to-date branch, unless otherwise specified, is always `ente`.
 
 - 💻 Update your laptop/desktop: `dts desktop update`
 
-- 🚙 Update your Duckiebot: `dts duckiebot update ROBOTNAME`
-(where `ROBOTNAME` is the name of your Duckiebot - real or virtual.)
+- 🚙 Update your Duckiebot: `dts duckiebot update ROBOT_NAME`
+(where `ROBOT_NAME` is the name of your Duckiebot - real or virtual.)
 
 **Note**: if your virtual robot hangs indefinitely when you try to update it, you can try to restart it with:
 
@@ -130,18 +130,18 @@ Then you can change to an overhead view by pressing 'v', which will give you a v
 You can build the code with 
 
 ```
-dts code build -R ROBOTNAME
+dts code build -R ROBOT_NAME
 ```
 
-where ROBOTNAME can be either a real or virtual robot. 
+where ROBOT_NAME can be either a real or virtual robot. 
 
 ### Testing the code
 
 Then you may run your code with 
 
-    $ dts code workbench -R ROBOTNAME [-m]
+    $ dts code workbench -R ROBOT_NAME [-m]
 
-where ROBOTNAME can be either a real or virtual robot, but if it is a virtual robot, you should include the `-m` option
+where ROBOT_NAME can be either a real or virtual robot, but if it is a virtual robot, you should include the `-m` option
 to indicate that you want to test it in the Duckiematrix.
 
 ## Credits and more
